@@ -1,0 +1,27 @@
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: arden-videohub-backend  # 微服务注册可用
+  servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 500MB
+
+  datasource:
+    url: jdbc:mysql://db:3306/arden_video_db?useSSL=false&serverTimezone=UTC
+    username: root
+    password: example
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: YourVeryStrongSecretKeyThatIsAtLeast32CharactersLong!
+  expiration: 604800000  # 7天（毫秒）

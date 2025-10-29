@@ -1,0 +1,2 @@
+// settings.gradle 占位文件
+rootProject.name = 'android-app'

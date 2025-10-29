@@ -1,0 +1,44 @@
+
+services:
+  arden-videohub-backend:
+    build: ./backend
+    ports:
+      - "8081:8081"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+    depends_on:
+      - db
+      - redis
+      - minio
+    networks:
+      - arden_network
+
+  db:
+    image: mysql:8.0
+    container_name: arden_videohub_db
+    environment:
+      MYSQL_DATABASE: arden_video_db
+      MYSQL_ROOT_PASSWORD: example
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - arden_network
+
+  minio:
+    image: minio/minio
+    container_name: arden_videohub_minio
+    environment:
+      MINIO_ROOT_USER: admin
+      MINIO_ROOT_PASSWORD: password123
+    volumes:
+      - minio_data:/data
+    networks:
+      - arden_network
+
+volumes:
+  db_data:
+  minio_data:
+
+networks:
+  arden_network:
+    driver: bridge
