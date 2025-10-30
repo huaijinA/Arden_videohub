@@ -1,1 +1,6 @@
 E:\project\java\Arden-videohub\backend\src\main\java\com\arden_videohub\ArdenVideoHubApplication.java
+E:\project\java\Arden-videohub\backend\src\main\java\com\arden_videohub\service\VideoService.java
+E:\project\java\Arden-videohub\backend\src\main\java\com\arden_videohub\repository\VideoRepository.java
+E:\project\java\Arden-videohub\backend\src\main\java\com\arden_videohub\controller\VideoController.java
+E:\project\java\Arden-videohub\backend\src\main\java\com\arden_videohub\service\impl\VideoServiceImpl.java
+E:\project\java\Arden-videohub\backend\src\main\java\com\arden_videohub\model\Video.java
